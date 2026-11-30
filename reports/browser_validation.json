@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "browser": "Codex in-app browser",
+  "preview": "localhost HTTP; file URL navigation not permitted by the browser tool",
+  "checks": [
+    "All seven analytical sections activate",
+    "Full dataset: 156121 orders and 1200 sellers",
+    "Electronics filter: 29240 orders and 546 sellers; accounting contribution displayed -$1.03M",
+    "Accounting waterfall reconciles to the selected contribution",
+    "Full-portfolio model holdout and failed release gate visible",
+    "Synthetic experiment ITT results and evidence boundary visible",
+    "Seller S00940 search and CSV export",
+    "Dark/light theme switching",
+    "Empty 2027 date selection has explicit zero-observation message",
+    "Reset restores full dataset",
+    "No browser console errors"
+  ],
+  "csv_download": {
+    "seller": "S00940",
+    "orders": 665,
+    "accounting_contribution": -14124.39,
+    "independent_source_match": true
+  },
+  "html_sha256": "eac1584db17c6aad0a9e38776c6e83be22e2d2c6ff46fc8d98abf9746d775884",
+  "limits": "Representative interactions and available viewport; not every possible filter combination or device."
+}

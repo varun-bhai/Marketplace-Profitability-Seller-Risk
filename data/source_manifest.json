@@ -1,0 +1,50 @@
+{
+  "synthetic": true,
+  "files": [
+    {
+      "path": "data/raw/buyers.csv",
+      "bytes": 463976,
+      "sha256": "bf65274f4de9bf085da04db57bfaa8d5883f0a1ebbc6c903e967f0456e6b9acf"
+    },
+    {
+      "path": "data/raw/disputes.csv",
+      "bytes": 1541272,
+      "sha256": "d8b589b4362c88a8cb49bcd335dae8d398a1ca39d904e74f9f700b788ebd0b1b"
+    },
+    {
+      "path": "data/raw/logistics_events.csv",
+      "bytes": 9951670,
+      "sha256": "cc8178d01bcf47f6f1c466dcdbcd047cb90e666863ad11789f061c981896e913"
+    },
+    {
+      "path": "data/raw/order_items.csv",
+      "bytes": 18012519,
+      "sha256": "5e3d84bbc819b0771a598686dc5ecef6feea4341317830e4fa9f974965d5d554"
+    },
+    {
+      "path": "data/raw/orders.csv",
+      "bytes": 14158680,
+      "sha256": "5779c5383e7b19f430ea8d13a3124cdac12c8eaf987ae944770cc2b8d1bb2fb5"
+    },
+    {
+      "path": "data/raw/payments.csv",
+      "bytes": 5959801,
+      "sha256": "307292bf525403ba5ee5210980c3a0fb642e809465b6c89bc80098578add83e5"
+    },
+    {
+      "path": "data/raw/products.csv",
+      "bytes": 1012496,
+      "sha256": "455846d914ada135cc8dc0b3239063c77905156f7776630cad7d97792fc1dc8c"
+    },
+    {
+      "path": "data/raw/refunds.csv",
+      "bytes": 1516354,
+      "sha256": "5edbfa27691fcfad8b2c65ee00398d654354f6a5b5f09ab6d3fb49c7d04b5194"
+    },
+    {
+      "path": "data/raw/sellers.csv",
+      "bytes": 96415,
+      "sha256": "40e39c1aaf1e0bfffca3557dd0e34b2e0afb2fd44bad93579adfc7764e22d993"
+    }
+  ]
+}

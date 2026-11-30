@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/mfidalgomartins/marketplace-profitability-risk-command-center",
+  "commit": "2f3da60d378aa05b5749c7eb593de1af717e08f7",
+  "source_archive_sha256": "259f41166ca688883f83cbe952626d092668ddec8ebc9f15dcdb2f63c13dc286",
+  "retrieved_at_utc": "2026-11-19T11:20:46.332842+00:00",
+  "source_url": "https://codeload.github.com/mfidalgomartins/marketplace-profitability-risk-command-center/tar.gz/2f3da60d378aa05b5749c7eb593de1af717e08f7",
+  "code_license": "MIT",
+  "data": "Synthetic marketplace data and intervention outcomes, not a company deployment."
+}

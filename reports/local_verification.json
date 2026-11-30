@@ -1,0 +1,228 @@
+{
+  "status": "passed",
+  "checks_total": 39,
+  "checks_passed": 39,
+  "checks": [
+    {
+      "name": "order_finance_grain",
+      "passed": true,
+      "detail": 156121
+    },
+    {
+      "name": "feature_order_grain",
+      "passed": true,
+      "detail": 156121
+    },
+    {
+      "name": "one_seller_per_order",
+      "passed": true,
+      "detail": "One-seller allocation assumption"
+    },
+    {
+      "name": "order_accounting_arithmetic",
+      "passed": true,
+      "detail": "Each order reconciles in integer cents"
+    },
+    {
+      "name": "net_revenue_arithmetic",
+      "passed": true,
+      "detail": "Gross commissions less reversals"
+    },
+    {
+      "name": "accounting_contribution_snapshot",
+      "passed": true,
+      "detail": {
+        "cents": -196496539
+      }
+    },
+    {
+      "name": "accounting_contribution_summary",
+      "passed": true,
+      "detail": {
+        "cents": -196496539
+      }
+    },
+    {
+      "name": "gross_commission_revenue_snapshot",
+      "passed": true,
+      "detail": {
+        "cents": 299859111
+      }
+    },
+    {
+      "name": "gross_commission_revenue_summary",
+      "passed": true,
+      "detail": {
+        "cents": 299859111
+      }
+    },
+    {
+      "name": "expense_summary_reconciles",
+      "passed": true,
+      "detail": 4646704.18
+    },
+    {
+      "name": "double_entry_balance",
+      "passed": true,
+      "detail": "Debit and credit totals agree"
+    },
+    {
+      "name": "finance_controls",
+      "passed": true,
+      "detail": "All finance reconciliation checks pass"
+    },
+    {
+      "name": "gmv_is_not_revenue",
+      "passed": true,
+      "detail": "Separate marketplace volume and platform income"
+    },
+    {
+      "name": "financial_bases_distinguished",
+      "passed": true,
+      "detail": {
+        "gross_loss_proxy": -4540026.08,
+        "accounting_contribution": -1964965.39
+      }
+    },
+    {
+      "name": "source_nonempty_products",
+      "passed": true,
+      "detail": 20326
+    },
+    {
+      "name": "source_nonempty_orders",
+      "passed": true,
+      "detail": 156121
+    },
+    {
+      "name": "source_nonempty_buyers",
+      "passed": true,
+      "detail": 9000
+    },
+    {
+      "name": "source_nonempty_refunds",
+      "passed": true,
+      "detail": 27835
+    },
+    {
+      "name": "source_nonempty_logistics_events",
+      "passed": true,
+      "detail": 156121
+    },
+    {
+      "name": "source_nonempty_disputes",
+      "passed": true,
+      "detail": 22146
+    },
+    {
+      "name": "source_nonempty_payments",
+      "passed": true,
+      "detail": 156121
+    },
+    {
+      "name": "source_nonempty_sellers",
+      "passed": true,
+      "detail": 1200
+    },
+    {
+      "name": "source_nonempty_order_items",
+      "passed": true,
+      "detail": 226097
+    },
+    {
+      "name": "automation_remains_blocked",
+      "passed": true,
+      "detail": "Failed model gate stays visible"
+    },
+    {
+      "name": "temporal_holdout_populated",
+      "passed": true,
+      "detail": "Matured holdout and recent shadow separated"
+    },
+    {
+      "name": "experiment_unique_order",
+      "passed": true,
+      "detail": 18983
+    },
+    {
+      "name": "formal_release",
+      "passed": true,
+      "detail": "Technical release does not approve model automation"
+    },
+    {
+      "name": "warehouse_controls",
+      "passed": true,
+      "detail": {
+        "checks": 54
+      }
+    },
+    {
+      "name": "metric_governance",
+      "passed": true,
+      "detail": "Financial headline metrics are contracted and recomputed"
+    },
+    {
+      "name": "dashboard_full_scope",
+      "passed": true,
+      "detail": 156121
+    },
+    {
+      "name": "dashboard_accounting_contribution",
+      "passed": true,
+      "detail": "Full-order scope, same accounting measure"
+    },
+    {
+      "name": "dashboard_offline_dependencies",
+      "passed": true,
+      "detail": "Embedded Plotly, data, styles and scripts"
+    },
+    {
+      "name": "dashboard_no_machine_paths",
+      "passed": true,
+      "detail": "Portable HTML"
+    },
+    {
+      "name": "sql_revenue_bridge",
+      "passed": true,
+      "detail": {
+        "rows": 1
+      }
+    },
+    {
+      "name": "sql_category_profitability",
+      "passed": true,
+      "detail": {
+        "rows": 8
+      }
+    },
+    {
+      "name": "sql_monthly_contribution",
+      "passed": true,
+      "detail": {
+        "rows": 24
+      }
+    },
+    {
+      "name": "sql_seller_review_queue",
+      "passed": true,
+      "detail": {
+        "rows": 30
+      }
+    },
+    {
+      "name": "sql_model_evaluation",
+      "passed": true,
+      "detail": {
+        "rows": 3
+      }
+    },
+    {
+      "name": "sql_synthetic_experiment",
+      "passed": true,
+      "detail": {
+        "rows": 2
+      }
+    }
+  ],
+  "scope": "Local synthetic analytical prototype; financial arithmetic and presentation checked separately from model deployment."
+}

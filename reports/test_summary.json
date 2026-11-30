@@ -1,0 +1,9 @@
+{
+  "tests": 165,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 1,
+  "passed": 164,
+  "coverage_percent": 86.85199098422238,
+  "skip_reason": "Optional PDF/UA renderer unavailable: native Pango/GObject libraries absent. Main ReportLab PDF is built and tested."
+}

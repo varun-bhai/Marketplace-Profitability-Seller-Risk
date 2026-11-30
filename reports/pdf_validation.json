@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pages": 33,
+  "figures": 20,
+  "format": "US Letter",
+  "renderer": "Bundled Poppler pdftoppm",
+  "all_pages_rendered_and_contact_sheets_reviewed": true,
+  "final_accounting_summary_reviewed_at_1200px": true,
+  "no_nearly_blank_body_pages": true,
+  "pdf_sha256": "c92bd2b4401590024bc1199fbbc4ea786357e332a67ac20b82b79200296926c4",
+  "limits": "Main PDF is a standard ReportLab document; PDF/UA accessibility conformance is not claimed."
+}
