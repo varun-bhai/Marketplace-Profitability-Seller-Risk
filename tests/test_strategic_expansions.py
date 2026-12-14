@@ -265,3 +265,22 @@ def test_accessible_pdf_contains_tagged_structure(tmp_path: Path) -> None:
     assert bool(catalog["/MarkInfo"]["/Marked"])
     assert str(catalog["/Lang"]) == "en"
     assert len(pdf) > 20_000
+
+
+def test_accessible_pdf_is_stable_across_font_subset_times(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    try:
+        from weasyprint.pdf import fonts
+    except (ImportError, OSError):
+        pytest.skip("The optional tagged PDF renderer needs native Pango/GObject.")
+
+    # Exercise the FontTools fallback even on hosts with native HarfBuzz subsetting.
+    monkeypatch.setattr(fonts, "harfbuzz_subset", None)
+    cfg = AccessibleReportConfig(
+        processed_dir=ROOT / "data/processed",
+        reports_dir=ROOT / "reports",
+        output_file=tmp_path / "accessible-summary.pdf",
+    )
+    monkeypatch.setenv("SOURCE_DATE_EPOCH", "1700000000")
+    first = build_accessible_report(cfg)
+    monkeypatch.setenv("SOURCE_DATE_EPOCH", "1700000060")
+    assert build_accessible_report(cfg) == first

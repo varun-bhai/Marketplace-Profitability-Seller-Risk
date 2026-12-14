@@ -275,12 +275,34 @@ def _build_html(inputs: dict[str, pd.DataFrame]) -> str:
 </html>"""
 
 
-def _stabilize_table_header_ids(_document: object, pdf: pydyf.PDF) -> None:
-    """Replace process-specific WeasyPrint table-header IDs with stable IDs."""
+def _stabilize_font_timestamp(stream: pydyf.Stream) -> None:
+    """Keep embedded font subsets independent of the machine's render time."""
+    if "Length1" not in stream.extra and stream.extra.get("Subtype") != "/OpenType":
+        return
+
+    from fontTools.ttLib import TTFont
+
+    # WeasyPrint's FontTools fallback stamps the subset with the current time.
+    # Reuse the font's creation date and let TTFont recalculate its checksums.
+    output = BytesIO()
+    with TTFont(BytesIO(stream.stream[0]), recalcTimestamp=False, recalcBBoxes=False) as font:
+        font["head"].modified = font["head"].created
+        font.save(output, reorderTables=False)
+    data = output.getvalue()
+    stream.stream = [data]
+    if "Length1" in stream.extra:
+        stream.extra["Length1"] = len(data)
+
+
+def _stabilize_pdf(_document: object, pdf: pydyf.PDF) -> None:
+    """Normalize font timestamps and process-specific table-header IDs."""
     header_ids: dict[str, str] = {}
     header_number = 0
 
     for pdf_object in pdf.objects:
+        if isinstance(pdf_object, pydyf.Stream):
+            _stabilize_font_timestamp(pdf_object)
+            continue
         if not isinstance(pdf_object, pydyf.Dictionary):
             continue
         if pdf_object.get("Type") != "/StructElem" or pdf_object.get("S") != "/TH":
@@ -319,7 +341,7 @@ def build_accessible_report(cfg: AccessibleReportConfig) -> bytes:
         pdf_tags=True,
         pdf_identifier=identifier,
         optimize_images=True,
-        finisher=_stabilize_table_header_ids,
+        finisher=_stabilize_pdf,
     )
     if not isinstance(pdf, bytes) or not pdf.startswith(b"%PDF"):
         raise ValueError("WeasyPrint did not produce a valid PDF byte stream.")
