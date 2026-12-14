@@ -94,7 +94,7 @@ def verify_project(root:Path=ROOT):
     (reports/"local_verification.json").write_text(json.dumps(report,indent=2)+"\n")
     memo=f"""# Marketplace management review
 
-**Vishal | Synthetic USD scenario | March 2024-February 2026**
+**Varun | Synthetic USD scenario | March 2024-February 2026**
 
 The portfolio contains **{len(orders):,} orders**. Gross marketplace value is **${finance.gross_marketplace_value:,.2f}**; platform gross commission revenue is **${finance.gross_commission_revenue:,.2f}**. After reversals and platform-borne expenses, reconciled accounting contribution is **${finance.accounting_contribution:,.2f}**.
 

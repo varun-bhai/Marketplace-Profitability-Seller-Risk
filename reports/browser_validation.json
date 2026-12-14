@@ -21,6 +21,8 @@
     "accounting_contribution": -14124.39,
     "independent_source_match": true
   },
-  "html_sha256": "eac1584db17c6aad0a9e38776c6e83be22e2d2c6ff46fc8d98abf9746d775884",
+  "original_test_html_sha256": "eac1584db17c6aad0a9e38776c6e83be22e2d2c6ff46fc8d98abf9746d775884",
+  "html_sha256": "311fb87de438f9ebd9ae214d80961d4ee38114a77e375a249ad7e11d48c9db8b",
+  "byline_check": "The original checks above refer to the earlier build. The updated dashboard was checked in Chrome for the Varun credit, filters, navigation and CSV download.",
   "limits": "Representative interactions and available viewport; not every possible filter combination or device."
 }

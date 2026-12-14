@@ -8,7 +8,7 @@ The package includes the nine raw CSVs, code, policies, small analytical outputs
 
 The HTML is self-contained. GitHub's ordinary file viewer shows its source; download it to use the controls. No hosted dashboard or automatic public deployment was configured.
 
-Keep `LICENSE`, `THIRD_PARTY_NOTICES.md`, `references/upstream_manifest.json` and `assets/fonts/OFL.txt`. The project is presented under Vishal's name with required source attribution.
+Keep `LICENSE`, `THIRD_PARTY_NOTICES.md`, `references/upstream_manifest.json` and `assets/fonts/OFL.txt`. The project is presented under Varun's name with required source attribution.
 
 Do not upload the outer development folder: it contains a virtual environment, original-source cache, temporary checks, previous packages, staged duplicate HTML and rebuilt databases.
 

@@ -625,7 +625,7 @@ def build():
         topMargin=1.5 * cm,
         bottomMargin=1.45 * cm,
         title="Marketplace Profitability, Fraud & Seller Quality",
-        author="Vishal",
+        author="Varun",
         subject="Marketplace analytical report",
     )
     body = Frame(MARGIN, 1.35 * cm, FW, PAGE_H - 2.9 * cm, id="body")
@@ -678,7 +678,7 @@ def build():
         [Paragraph("PREPARED FOR", ST["MetaLabel"]), Paragraph("PREPARED BY", ST["MetaLabel"])],
         [
             Paragraph("CFO and Marketplace Executive Committee", ST["MetaValue"]),
-            Paragraph("Vishal", ST["MetaValue"]),
+            Paragraph("Varun", ST["MetaValue"]),
         ],
     ]
     mt = Table(meta, colWidths=[FW / 2, FW / 2])

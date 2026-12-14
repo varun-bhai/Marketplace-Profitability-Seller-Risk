@@ -1,6 +1,6 @@
 # Marketplace management review
 
-**Vishal | Synthetic USD scenario | March 2024-February 2026**
+**Varun | Synthetic USD scenario | March 2024-February 2026**
 
 The portfolio contains **156,121 orders**. Gross marketplace value is **$27,151,764.10**; platform gross commission revenue is **$2,998,591.11**. After reversals and platform-borne expenses, reconciled accounting contribution is **$-1,964,965.39**.
 

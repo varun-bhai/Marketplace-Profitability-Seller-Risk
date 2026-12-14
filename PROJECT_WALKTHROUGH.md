@@ -1,6 +1,6 @@
 # Project walkthrough
 
-**Vishal | Marketplace profitability and seller risk**
+**Varun | Marketplace profitability and seller risk**
 
 The central question is whether a marketplace's growth pays for the platform's costs and risks. A large GMV number alone does not answer that question: most merchandise value belongs to sellers, while the platform earns commissions.
 

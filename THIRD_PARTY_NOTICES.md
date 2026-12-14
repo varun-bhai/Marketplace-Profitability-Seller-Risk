@@ -6,4 +6,4 @@ Retained components include generation, feature engineering, scoring, temporal v
 
 PT Serif fonts in `assets/fonts/` are supplied under SIL Open Font License 1.1; retain [assets/fonts/OFL.txt](assets/fonts/OFL.txt). Dependency names and resolved versions are recorded in `requirements-lock.txt`; each package retains its own licence.
 
-The local portfolio adaptation, analytical review and delivery are presented under Vishal's name. No source author, employer or institution is represented as endorsing this implementation.
+The local portfolio adaptation, analytical review and delivery are presented under Varun's name. No source author, employer or institution is represented as endorsing this implementation.

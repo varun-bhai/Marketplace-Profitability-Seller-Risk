@@ -16,7 +16,7 @@ def make_notebook(root:Path=ROOT):
     cells=[]
     def md(text):cells.append(nbf.v4.new_markdown_cell(text))
     def code(text):cells.append(nbf.v4.new_code_cell(text))
-    md("# Marketplace profitability and seller risk\n\n**Vishal | Synthetic USD scenario, March 2024-February 2026**\n\n"
+    md("# Marketplace profitability and seller risk\n\n**Varun | Synthetic USD scenario, March 2024-February 2026**\n\n"
        "I investigate the relationship between marketplace volume, platform income, contribution and seller risk. "
        "This notebook uses the full data population and distinguishes reconciled management accounts from gross-loss stress diagnostics. "
        "Source adaptation and licences are recorded in `THIRD_PARTY_NOTICES.md`.")

@@ -409,7 +409,7 @@ def _dashboard_html(data_json: str, plotly_js: str) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Marketplace Profitability · Vishal</title>
+  <title>Marketplace Profitability · Varun</title>
   <style>
     :root {
       --bg-start: #f5f5f7;
@@ -1581,7 +1581,7 @@ def _dashboard_html(data_json: str, plotly_js: str) -> str:
   </style>
 </head>
 <body data-theme="light">
-<div style="padding:10px 24px;background:#eeedfd;color:#28244f;font-size:14px;text-align:center">Vishal · Synthetic USD marketplace analysis · Full-order filters · Model automation not approved</div>
+<div style="padding:10px 24px;background:#eeedfd;color:#28244f;font-size:14px;text-align:center">Varun · Synthetic USD marketplace analysis · Full-order filters · Model automation not approved</div>
   <a class="skip-link" href="#mainContent">Skip to dashboard content</a>
   <div class="top-shell">
     <div class="header">

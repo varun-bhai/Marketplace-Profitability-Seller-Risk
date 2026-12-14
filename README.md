@@ -1,6 +1,6 @@
 # Marketplace Profitability & Seller Risk Analysis
 
-**Portfolio implementation and analysis: Vishal**
+**Portfolio implementation and analysis: Varun**
 
 I investigate whether marketplace growth generates platform contribution, which categories and sellers create exposure, and what evidence is needed before acting on a risk score. The project connects order-level management accounts, SQL analysis, seller review, temporal risk validation and scenario planning.
 
